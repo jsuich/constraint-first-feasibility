@@ -4,7 +4,10 @@
 
 Joshua P. Suich · [ORCID 0009-0000-0827-467X](https://orcid.org/0009-0000-0827-467X)
 
-📄 **[Read the paper](paper/constraint-first-feasibility-whitepaper.md)**
+**New here? [Start with the plain-language article](ARTICLE.md)** — five
+minutes, no engineering background needed.
+
+📄 **[Read the full paper](paper/constraint-first-feasibility-whitepaper.md)**
 
 ## What this is
 
